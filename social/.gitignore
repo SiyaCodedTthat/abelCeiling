@@ -1,0 +1,7 @@
+# Ignore uploaded media
+uploads/
+# Ignore environment local overrides
+includes/config.local.php
+# Node/editor junk
+.DS_Store
+Thumbs.db
